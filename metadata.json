@@ -1,0 +1,6 @@
+{
+  "name": "Retro Focus",
+  "description": "A retro-themed 8-bit productivity application with Todo, Pomodoro, Live Clock, custom neon-glow customizer, notifications, and Screensaver.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
